@@ -1,0 +1,13 @@
+version: "3.8"
+
+services:
+  tacto-api:
+    build: .
+    container_name: tacto-api
+    ports:
+      - "9180:9180"
+    env_file:
+      - .env
+    volumes:
+      - ./tacto_token.json:/app/tacto_token.json
+    restart: unless-stopped

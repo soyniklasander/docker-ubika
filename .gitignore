@@ -1,0 +1,7 @@
+.env
+__pycache__/
+*.pyc
+api_server.log
+api_server.pid
+tacto_token.json
+resultado.xlsx
